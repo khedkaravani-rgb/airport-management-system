@@ -1,3 +1,7 @@
+# ABOUT
+AMS Skyport serves as an airport management platform to track live flights, check-ins, and airport staff/crew info.
+Uses concepts of SQL/RDBMS and frontend development.
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
